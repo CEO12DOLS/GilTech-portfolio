@@ -35,8 +35,10 @@ setTimeout(() => {
 
 //Gemini//
 const hamburger = document.getElementById("hamburger");
-const sideMenu = document.getElementById("sideMenu");
+
+const menu = document.querySelector('.side-menu');
 const closeBtn = document.getElementById("closeBtn");
+const noscroll = document.querySelector('.noscroll')
 
 const resumeBtn = document.getElementById("resumeBtn");
 const resumeMenu = document.getElementById("resumeMenu");
@@ -44,14 +46,20 @@ const resumeMenu = document.getElementById("resumeMenu");
 /* HAMBURGER MENU */
 hamburger.addEventListener("click", () => {
   hamburger.classList.toggle("active");
-  sideMenu.classList.toggle("active");
+  menu.classList.toggle("active");
+  noscroll.classList.add('active')
 });
 
 /* CLOSE MENU */
 closeBtn.addEventListener("click", () => {
-  sideMenu.classList.remove("active");
+menu.classList.remove("active");
   hamburger.classList.remove("active");
+  noscroll.classList.remove('active')
 });
+
+/*DISABLE SCROLL ON MENU*/
+
+
 
 /* RESUME DROPDOWN */
 resumeBtn.addEventListener("click", () => {

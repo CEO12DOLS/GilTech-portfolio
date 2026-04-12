@@ -1,3 +1,10 @@
+html,body{
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+body.active{
+  overflow-y: hidden;
+}
 #splash-screen {
   display: flex;
   justify-content: center;
@@ -236,8 +243,10 @@
   z-index: 1050;
 }
 
+
+
 /* FULL SCREEN ON MOBILE */
-@media (max-width: 768px) {
+@media (max-width: 1000px) {
   .side-menu {
     width: 100%;
   }
@@ -342,6 +351,9 @@
     box-shadow: 0 0 35px rgba(0, 212, 255, 0.9);
     transform: translateY(-5px);
 }
+#hireBtn{
+  border: none;
+}
 a{
   text-decoration: none;
 }
@@ -349,7 +361,7 @@ a{
 /* Mobile Responsiveness tweaks */
 @media (max-width: 768px) {
     .main-name {
-        font-size: 3.5rem; /* Scales down for mobile tablets/phones */
+        font-size: 3.5rem; 
     }
     .hello {
         font-size: 1.5rem;
@@ -372,7 +384,6 @@ a{
 }
 
 /*About*/
-/* BACKGROUND */
 .about-section {
   color: #fff;
 }
